@@ -12,7 +12,7 @@ description: >-
 
 # Scanned PDF to book you can listen to
 
-Version 5.1 (2026-12-25). Proven on all 49 volumes of the Pentagon Papers: 8,291 scanned pages, 2.6 million words, 317 hours of audio. In blind audits of 734 pages (256,762 words) no
+Version 5.1 (2026-12-25). Proven on all 49 volumes of the Pentagon Papers: 8,292 scanned pages, 2.6 million words, 317 hours of audio. In blind audits of 734 pages (256,762 words) no
 word differed from the page; the first conversions of the same scans, made with the fast route of an early version, had 41 wrong words in 1,000 (median). New in 5.1: the skill was tried on things it was not made for, and what failed is mended: the rules of narration on twelve other
 books (novels, history, science, economics, philosophy, two technical reports; 1.4 million words), the preparation of pages on old printed ones, among them brown paper on which the machine had read nothing.
 Earlier versions: `references/history.md`.

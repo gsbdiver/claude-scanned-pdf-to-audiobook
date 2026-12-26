@@ -6,7 +6,7 @@ What makes it different: every page is checked against its picture, the finished
 
 ## What it has done
 
-All 49 volumes of the Pentagon Papers, as released by the National Archives in 2011: 8,291 scanned pages, 2.6 million words, 317 hours of audio. Blind audits of 734 pages (256,762 words) found no word that differed from the page. The first conversions of the same scans, made with text recognition and a spelling check, had a median of 41 wrong words in every 1,000.
+All 49 volumes of the Pentagon Papers, as released by the National Archives in 2011: 8,292 scanned pages, 2.6 million words, 317 hours of audio. Blind audits of 734 pages (256,762 words) found no word that differed from the page. The first conversions of the same scans, made with text recognition and a spelling check, had a median of 41 wrong words in every 1,000.
 
 ## What to expect
 
