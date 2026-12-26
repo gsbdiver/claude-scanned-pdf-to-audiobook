@@ -17,7 +17,7 @@ All 49 volumes of the Pentagon Papers, as released by the National Archives in 2
 
 ## Install
 
-**Claude (web or desktop app):** download `pdf-to-tts-epub.zip` from the [latest release](https://github.com/gsbdiver/claude-scanned-pdf-to-audiobook/releases/latest). In Claude, click Plugins in the sidebar, then Add > Upload plugin, and choose the zip. If your sidebar shows Customize instead: Customize > Skills > + > Create skill > Upload a skill. Make sure the skill is turned on. Skills need code execution turned on; on Team and Enterprise plans an owner controls that setting.
+**Claude (web or desktop app):** download [`pdf-to-tts-epub.zip`](https://github.com/gsbdiver/claude-scanned-pdf-to-audiobook/raw/main/pdf-to-tts-epub.zip). In Claude, click Plugins in the sidebar, then Add > Upload plugin, and choose the zip. If your sidebar shows Customize instead: Customize > Skills > + > Create skill > Upload a skill. Make sure the skill is turned on. Skills need code execution turned on; on Team and Enterprise plans an owner controls that setting.
 
 **Claude Code:** copy the `pdf-to-tts-epub` folder into `~/.claude/skills/`.
 
