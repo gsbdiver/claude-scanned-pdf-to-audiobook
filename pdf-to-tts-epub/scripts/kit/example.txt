@@ -1,0 +1,15 @@
+<<continues here from the page before, so the file starts with this mark.
+
+## II. THE DECISION
+
+### A. COMUSMACV's Request
+
+An ordinary paragraph is one line, however long. The next one quotes a cable:
+
+> "The first paragraph of the quotation.
+
+> "The second paragraph of it."
+
+18 Aug 64 | EMBTEL 465 | An entry of the chronology.
+
+The last paragraph runs on to the next page, so the file ends with>>

@@ -1,0 +1,547 @@
+# saytest.txt -- see saytest.py. Lines of print that were once said wrongly, or that guard a rule.
+
+# dates, times and years
+Le Chang handed DCM at 1:00 p.m. Ho Chi Minh's reply to the letter.
+= Le Chang handed DCM at one P M Ho Chi Minh's reply to the letter.
+until almost 1:00 a.m. Discussion covered the war. before 10:00 a.m. British time; 5 p.m. Governor Harriman met him; October 17, 1950, 10 a.m. Present were General Malony and others.
+= Until almost one A M. Discussion covered the war. before ten A M British time; five P M Governor Harriman met him; October seventeenth, nineteen fifty, ten A M. Present were General Malony and others.
+the eleven months (Aug 66 through Jun 67) for which
+= The eleven months, August nineteen sixty-six through June nineteen sixty-seven, for which
+Term of office: 31 Jul 65 - Apr 67.
+= Term of office: thirty-one July nineteen sixty-five to April nineteen sixty-seven.
+The programs began in Jan 67.
+= The programs began in January nineteen sixty-seven.
+May 1964 and May 40 men went
+= May nineteen sixty-four and May forty men went
+In June 50 men left
+= In June fifty men left
+May 1964 and in May 40 men went. In June 50 men left.
+= May nineteen sixty-four and in May forty men went. In June fifty men left.
+for operations: May 33, June 35, July 31, August 33, September 52, October 78.
+= For operations: May thirty-three, June thirty-five, July thirty-first, August thirty-three, September fifty-two, October seventy-eight.
+Jan 62, Dec 60 and Apr 65; between Nov 63 and Jun 64.
+= January nineteen sixty-two, December nineteen sixty and April nineteen sixty-five; between November nineteen sixty-three and June nineteen sixty-four.
+On December 2 and 4, 12/15-19/66 and Dec 5; from 1964-June 1965.
+= On December second and fourth, December fifteenth to nineteenth, nineteen sixty-six and December fifth; from nineteen sixty-four to June nineteen sixty-five.
+at 0215 and 15:00 and 1609Z and 112300 Zulu, at 4 PM
+= At oh two fifteen and fifteen hundred and sixteen oh nine Zulu and one one two three oh oh Zulu, at four P M.
+in late 1964-early 1965, on 17 March 64, in the 1930's
+= In late nineteen sixty-four, early nineteen sixty-five, on seventeen March nineteen sixty-four, in the nineteen thirties
+General [Vo Nguyen] Giap spoke (6/29/66, 7/9/66). Ronning II was over.
+= General Vo Nguyen Giap spoke, see June twenty-ninth and July ninth, nineteen sixty-six. Ronning two was over.
+the 9/24 telecon; 105 men were there in 1961.
+= The September twenty-fourth telecon; one hundred five men were there in nineteen sixty-one.
+
+# numbers
+schedules for 105 and 155 mm howitzers; 60 and 81mm mortars
+= Schedules for one oh five and one fifty-five millimeter howitzers; sixty and eighty-one millimeter mortars
+from 1.7:1 to 1.6:1.
+= From one point seven to one to one point six to one.
+$30 to $40 million, $3.5 or 4 billion, $105,000, a total of $15M.
+= Thirty to forty million dollars, three point five or four billion dollars, one hundred five thousand dollars, a total of fifteen million dollars.
+from 10:00 a.m. to 2:30 p.m.
+= From ten A M to two thirty P M.
+10:00 a.m. Lodge and Felt meet.
+= Ten A M. Lodge and Felt meet.
+The ratio was 1:5.6 and then 2:1 in 1966 at 3:15.
+= The ratio was one to five point six and then two to one in nineteen sixty-six at three fifteen.
+$1.5-2 billion, $3-4 million, $250-400 million, $1.2-1.5 billion a year
+= One point five to two billion dollars, three to four million dollars, two hundred fifty to four hundred million dollars, one point two to one point five billion dollars a year
+the 105-mm. howitzers, 155mm guns, 81-mm. mortars, 60-MM mortars, 175mm, 7.62mm, 106 mm. recoilless rifles, 57 mm rifle.
+= The one oh five millimeter howitzers, one fifty-five millimeter guns, eighty-one millimeter mortars, sixty millimeter mortars, one seventy-five millimeter, seven point six two millimeter, one oh six millimeter recoilless rifles, fifty-seven millimeter rifle.
+a $50 million loan and $100-million and $124 millions
+= A fifty million dollar loan and one hundred million dollars and one hundred twenty-four million dollars
+$.8 million, US$ 114.5 m, .3%, .66%, 300km, 6/9ths, 40/50,000 men
+= Zero point eight million dollars, one hundred fourteen point five million dollars, zero point three percent, zero point six six percent, three hundred kilometers, six ninths, forty to fifty thousand men
+The troops numbered 23-24,000; 20-23 degrees; a ratio of 1.7/1; 50% of 1/3 of it.
+= The troops numbered twenty-three to twenty-four thousand; twenty to twenty-three degrees; a ratio of one point seven to one; fifty percent of one third of it.
+the 1st, 2d and 3d Battalions of the 325th Division; 1st Bn., 9th Inf. Div.
+= The first, second and third Battalions of the three twenty-fifth Division; first Battalion, ninth Infantry Division.
+D+40, the 150+ battalion level, R&D, O&M; A = B.
+= D plus forty, the one hundred fifty plus battalion level, R and D, O and M; A equals B.
+
+# papers, telegrams, estimates
+Section 106a(1) of the Act and subparagraph 6c(3) of the draft
+= Section one hundred six A one of the Act and subparagraph six C three of the draft
+Special National Intelligence Estimate 10-4-54 and Estimate 14.3-66, published later.
+= Special National Intelligence Estimate ten, four, fifty-four and Estimate fourteen point three, sixty-six, published later.
+[Note: This directive supersedes MACV Directive 10-12, 20 October 1966]
+= Note: This directive supersedes MACV Directive ten, twelve, twenty October nineteen sixty-six. End of note.
+SNIE 63.1-2/1-55 and NIE 14.3/53-61 and SNIE 10-3-61 and NIE 53-63 say so.
+= SNIE sixty-three point one, two slash one, fifty-five and NIE fourteen point three, fifty-three, sixty-one and SNIE ten, three, sixty-one and NIE fifty-three, sixty-three say so.
+According to Estimate Number 63-6-54, the position is weak.
+= According to Estimate Number sixty-three, six, fifty-four, the position is weak.
+See para. 14 and paras. 24-30, and Paragraph 4.b. of the paper.
+= See paragraph fourteen and paragraphs twenty-four to thirty, and Paragraph four B of the paper.
+subparagraph 3 a should be changed on 1 Dec 1954 by Gp. Capt. Smith and Radm. Jones.
+= Subparagraph three A should be changed on one December nineteen fifty-four by Group Captain Smith and Rear Admiral Jones.
+Article 14 (d) of the Accords and Article 14(d) too.
+= Article fourteen, D, of the Accords and Article fourteen, D, too.
+JCS 4188-63 and CINCPAC 040145Z refer.
+= JCS forty-one eighty-eight, sixty-three and CINCPAC oh four oh one four five Zulu refer.
+CINCPAC message 140659Z June 66. CINCPAC msg 140659Z Jun 66 and CINCPAC 040145Z.
+= CINCPAC message one four oh six five nine Zulu June nineteen sixty-six. CINCPAC message one four oh six five nine Zulu June nineteen sixty-six and CINCPAC oh four oh one four five Zulu.
+of subparagraph 6 c(3) of the draft; subparagraph 6 c (3), and 5 b(2)
+= Of subparagraph six C three of the draft; subparagraph six C three, and five B two
+Embassy Saigon Msg 2112. JCS Msg 6073 to MACV. State Department Message 2332.
+= Embassy Saigon message twenty-one twelve. JCS message sixty seventy-three to MACV. State Department Message twenty-three thirty-two.
+National Intelligence Estimate No. 10-62, dated 21 May; ORE 50-50, 7 September 1950.
+= National Intelligence Estimate Number ten, sixty-two, dated twenty-one May; ORE fifty, fifty, seven September nineteen fifty.
+Item I F, Encl F to App 9. See App. IV and Encl. 2.
+= Item I F, Enclosure F to Appendix nine. See Appendix four and Enclosure two.
+The AN/PRC-41 and AN/PRC/41s were sent.
+= The A N PRC forty-one and A N PRC forty-ones were sent.
+State Department MSG DTG 0921.
+= State Department message DTG oh nine twenty-one.
+MACV Directive 10-12 and Directive 525-4 and Field Manual No. 100-5 say so; pages 10-12 do not.
+= MACV Directive ten, twelve and Directive five twenty-five, four and Field Manual Number one hundred, five say so; pages ten to twelve do not.
+State Department Message 2332 and Message 140659Z.
+= State Department Message twenty-three thirty-two and Message one four oh six five nine Zulu.
+National Intelligence Estimates Nos. 63-55 and SNIE 10-62.
+= National Intelligence Estimates Numbers sixty-three, fifty-five and SNIE ten, sixty-two.
+Saigon 2212 and Paris 10204 were sent; Telegram 4530; NSC Action 1074-a; Article II(4).
+= Saigon twenty-two twelve and Paris one zero two zero four were sent; Telegram forty-five thirty; NSC Action ten seventy-four A; Article two, four.
+Phase A, Phase II, Article IV, NSC 5429/2 and NIE 63-7-54; Plan 5/61.
+= Phase A, Phase two, Article four, NSC fifty-four twenty-nine slash two and NIE sixty-three, seven, fifty-four; Plan five slash sixty-one.
+OPLAN 32-64 and BLT 3/9 and II Corps; NSAM 314, whose aim was clear.
+= OPLAN thirty-two, sixty-four and BLT three nine and Second Corps; NSAM three fourteen, whose aim was clear.
+subparagraphs 6d and 7f of par. 22, P.L. 480, Appr. by Rusk
+= Subparagraphs six D and seven F of paragraph twenty-two, Public Law four eighty, Approved by Rusk
+Memorandum NO. 328 and NSAM 288; Phases I, II, and IIA; Phase IIIB; Annex IIB
+= Memorandum number three twenty-eight and NSAM two eighty-eight; Phases one, two, and Two A; Phase Three B; Annex Two B
+
+# titles, names, places
+Popes Leo XIII and Pius XI wrote. Pope Paul VI spoke.
+= Popes Leo the Thirteenth and Pius the Eleventh wrote. Pope Paul the Sixth spoke.
+M. La Chambre said he was convinced. He met M. De Jean. He represents France. M. de Margerie agreed.
+= Monsieur La Chambre said he was convinced. He met Monsieur De Jean. He represents France. Monsieur de Margerie agreed.
+Messrs. Baggs and Ashmore met at 3:00 P.M., FOA.
+= Messrs Baggs and Ashmore met at three P M, FOA.
+Mr. Young, Jr. December 7, 1955.
+= Mr. Young, Junior. December seventh, nineteen fifty-five.
+Fall, Bernard, et al. Every student agrees.
+= Fall, Bernard, et al. Every student agrees.
+Senator Morse (D-Ore.) and Senator Aiken (R-Vt.) spoke.
+= Senator Morse, Democrat of Oregon, and Senator Aiken, Republican of Vermont, spoke.
+Brig. Gen. Lansdale and Maj. Gen. O'Daniel and Lt. Gen. Williams came.
+= Brigadier General Lansdale and Major General O'Daniel and Lieutenant General Williams came.
+Brig. Thompson, the British adviser, spoke.
+= Brigadier Thompson, the British adviser, spoke.
+Jean Letourneau, M. Pignon and M. Bidault, with MM. Mendes-France and Faure.
+= Jean Letourneau, Monsieur Pignon and Monsieur Bidault, with Messieurs Mendes-France and Faure.
+V. P. Mock, Chairman of the board, said so.
+= V.P. Mock, Chairman of the board, said so.
+J. Lawton Collins went to Saigon.
+= J. Lawton Collins went to Saigon.
+M. The Government will act.
+= M. The Government will act.
+Fall, Bernard, et al. Every student agrees. Khrushchev, et al., into "peaceful competition"
+= Fall, Bernard, et al. Every student agrees. Khrushchev, et al, into peaceful competition
+Suspicious of progress reports, SecState, et al. Suspicious of progress report
+= Suspicious of progress reports, Secretary of State, et al. Suspicious of progress report
+Senator Morse (D-Ore.) and Senator Aiken (R., Vt.) and Fulbright (D-Ark) spoke. (D-Day) Remove dependents.
+= Senator Morse, Democrat of Oregon, and Senator Aiken, Republican of Vermont, and Fulbright, Democrat of Arkansas, spoke. D-Day. Remove dependents.
+in Washington, D.C., March 11; in Philadelphia, Pa.; CHMAAG/Vietnam and MAAG/Saigon agreed.
+= In Washington, DC, March eleventh; in Philadelphia, Pennsylvania; CHMAAG Vietnam and MAAG Saigon agreed.
+JCRR and MDAP and F-4C aircraft over Route Package VI; I Corps; Option A is out.
+= JCRR and MDAP and F four C aircraft over Route Package six; I Corps; Option A is out.
+
+# brackets, lists and stops
+(Text) Hanoi, 28 January. (A Defector) spoke.
+= Text. Hanoi, twenty-eight January. A Defector, spoke.
+MAAG/Saigon and CHMAAG/Vietnam agreed.
+= MAAG Saigon and CHMAAG Vietnam agreed.
+Does not rpt not contemplate this.
+= Does not, repeat not, contemplate this.
+It is step (3) above and course (a), and Appendix (9), Tab (1).
+= It is step three above and course A, and Appendix nine, Tab one.
+any two (2) of the nation(s) in forty-five (45) districts and eighty (80) more
+= Any two of the nations in forty-five districts and eighty more
+If (B) should occur, the terms set forth in reference (A) remain.
+= If B should occur, the terms set forth in reference A remain.
+We propose: (1) Paris should urge this; (2) London should agree; and (3) Bonn should pay.
+= We propose: one, Paris should urge this; two, London should agree; and three, Bonn should pay.
+(?word) in the text of the radio.
+= Word in the text of the radio.
+The office is in Room 4852 of the building.
+= The office is in Room forty-eight fifty-two of the building.
+B-26's and T-28s and A-1H's and SC-47s flew.
+= B twenty-sixes and T twenty-eights and A one H's and S C forty-sevens flew.
+OPERATION FLAMING DART I and ROLLING THUNDER V were raids. I BELIEVE THAT I SHOULD GO.
+= Operation Flaming Dart One and Rolling Thunder Five were raids. I Believe that I Should go.
+US-GVN relations and MACV-JGS talks; GVN-sponsored elections; a CIA-wide view.
+= US and GVN relations and MACV and JGS talks; GVN sponsored elections; a CIA-wide view.
+J2 and G-3 and S3 met with the J-3.
+= J two and G three and S three met with the J three.
+The 325th Division (-) and the 1st Battalion (+) moved.
+= The three twenty-fifth Division, without some of its units, and the first Battalion, reinforced, moved.
+A. Communist China is the enemy.
+= A. Communist China is the enemy.
+"g. Exploit available means of control.
+= G. Exploit available means of control.
+i. The first item.
+= One. The first item.
+[that will] threaten [his requested] forces and [sic] more.
+= That will threaten his requested forces and more.
+"3) How can we do (that is, soon) this (and more)?
+= Three, How can we do, that is, soon, this, and more?
+Operations FLAMING DART I and II began. He believes that I should go.
+= Operations Flaming Dart One and two began. He believes that I should go.
+lines of communication (LOCs) in II, III and IV CTZs and in I and IV CTZs; II and III Corps; I Corps
+= Lines of communication, LOCs, in Second, Third and Fourth CTZs and in First and Fourth CTZs; Second and Third Corps; I Corps
+the CG III MAF and CG, III MAF, and CG 3d Division
+= The Commanding General Three MAF and Commanding General, Three MAF, and Commanding General third Division
+JGS and MACV-JGS and MEB and AID officials; the CIDG and RF/PF forces.
+= JGS and MACV and JGS and MEB and AID officials; the CIDG and RF and PF forces.
+October 110, November 74, December 106.
+= October one hundred ten, November seventy-four, December one hundred six.
+He said that AID, or A.I.D., would pay.
+= He said that AID, or AID, would pay.
+2. [omission] and more.
+= Two. Omission, and more.
+a. the first.
+= A. the first.
+Two men came. they left.
+= Two men came. they left.
+He recommended (1) a small staff (2) two officers. We propose a) cessation of hostilities, b) policing of borders.
+= He recommended, one, a small staff; two, two officers. We propose A, cessation of hostilities, B, policing of borders.
+a note from the Govt. I said so. Halted by the U.S. An attack followed. He was in the U.S. in May, i.e., late, etc. The end.
+= A note from the Government. I said so. Halted by the US. An attack followed. He was in the US in May, that is, late, et cetera. The end.
+throughout Vietnam...RC is the principal means. We went...The end.
+= Throughout Vietnam. RC is the principal means. We went. The end.
+
+# words in capitals
+I BELIEVE THAT I SHOULD GO. WE MUST NOT. IT IS SO.
+= I Believe that I Should go. We Must not. It is so.
+on a DE SOTO patrol off the coast; Operation EL PASO II began; LAM SON 72 was over.
+= On a De Soto patrol off the coast; Operation El Paso two began; Lam Son seventy-two was over.
+It was followed by DAVEY CROCKETT (4-16 May) and HICKORY.
+= It was followed by Davey Crockett, four to sixteen May, and Hickory.
+PREMIER NGUYEN CAO KY MET GENERAL THIEU AT DA NANG AND HO CHI MINH CITY.
+= Premier Nguyen Cao Ky Met General Thieu at Da Nang and Ho Chi Minh City.
+a release of JAN 17; 16 OCT: On balance we agree. 5 MAR 65.
+= A release of January seventeenth; sixteen October: On balance we agree. Five March nineteen sixty-five.
+overtures to GOA and GNZ; an HMM squadron; the total problem in SEASIA; the CIDG and the SLFEO
+= Overtures to GOA and GNZ; an HMM squadron; the total problem in SEASIA; the CIDG and the SLFEO
+
+# telegrams in shorthand
+Niact. Eyes only for the Secretary. Niact 4085 and NIACT 12.
+= Night action. Eyes only for the Secretary. Night action, forty eighty-five and Night action twelve.
+§Dept does not rpt not contemplate this. DA IN 130977 refers.
+= Department does not, repeat not, contemplate this. D A in one three zero nine seven seven refers.
+§Govt Vietnam asks. Tell Govt Hanoi we agree w/ your 375, my 1964 and Deptel 1445.
+= Government Vietnam asks. Tell Government Hanoi we agree with your three seventy-five, my one nine six four and Department telegram one four four five.
+§CAS Saigon 2110 and Embtel 1954 say Geneva 1954 was wrong.
+= CAS Saigon twenty-one ten and Embassy telegram one nine five four say Geneva nineteen fifty-four was wrong.
+§Present threat of Chi invasion. Chi-Commie invasion threat does not. Chi Commies move.
+= Present threat of Chinese invasion. Chinese Commie invasion threat does not. Chinese Commies move.
+§Sixth: your 1465 of August 23 is outstanding; Embtel 1465 too.
+= Sixth: your one four six five of August twenty-third is outstanding; Embassy telegram one four six five too.
+§Msg from JCS. Msg 2112 refers. Embtels 1190 and 1197.
+= Message from JCS. Message twenty-one twelve refers. Embassy telegrams one one nine zero and one one nine seven.
+§State Department Msg 2332. Embassy Saigon Msg 2112.
+= State Department message twenty-three thirty-two. Embassy Saigon message twenty-one twelve.
+§Dept believes Govt wld seek FR views re mil aid; Emb shld inform Fonmin soonest.
+= Department believes Government would seek French views regarding military aid; Embassy should inform Foreign Minister soonest.
+§Reur 1465, pls rpt para 3. Chi Commies cld attack. FYI, US Govt prepared negot w/ Bao Dai.
+= Regarding your one four six five, please repeat paragraph three. Chinese Commies could attack. FYI, US Government prepared negotiation with Bao Dai.
+§Tell him we agree w/ your 375.
+= Tell him we agree with your three seventy-five.
+
+# sounds: words with two of them, names, words that the dictionary has wrong
+The use of force was limited, and they use it seldom.
+= The use of force was limited, and they use it seldom.
+~ jˈus ʌv | jˈuz ɪt
+He knew that the army would not hold, and that army was all he had.
+= He knew that the army would not hold, and that army was all he had.
+~ ðæt ði | ðæt ˈɑɹmi
+They had the will to fight and they will fight.
+= They had the will to fight and they will fight.
+~ ðə wˈɪl | ðA wɪl
+The war drew to a close, and troops stood close to the border.
+= The war drew to a close, and troops stood close to the border.
+~ ɐ klˈOz | klˈOs
+The bases near Hue were attacked.
+= The bases near Hue were attacked.
+~ bˈAsᵻz | hwˈA
+The increase was large. They increase the pressure, and progress was slow while they progress.
+= The increase was large. They increase the pressure, and progress was slow while they progress.
+~ ˈɪnkɹˌis | ɪnkɹˈis | pɹˈɑɡɹəs | pɹəɡɹˈɛs
+They read the record and will record the vote; the present state, they present it; a permit, to permit.
+= They read the record and will record the vote; the present state, they present it; a permit, to permit.
+~ ɹˈɛd | ɹˈɛkəɹd | ɹəkˈɔɹd | pɹˈɛzᵊnt | pɹizˈɛnt | pˈɜɹmɪt | pəɹmˈɪt
+The President was content with the content; he lives in Hue; the lives of many; a separate force; they separate them.
+= The President was content with the content; he lives in Hue; the lives of many; a separate force; they separate them.
+~ kəntˈɛnt | kˈɑntɛnt | lˈɪvz | lˈIvz | sˈɛpəɹət | sˈɛpəɹˌAt
+Durbrow, Secto 12 and Tosec 45, Mendes-France, Nguyen Cao Ky and the Plaine des Jarres.
+= Durbrow, Secto twelve and Tosec forty-five, Mendes-France, Nguyen Cao Ky and the Plaine des Jarres.
+~ dˌɜɹbɹˈW | sˈɛktO | tˈOsˌɛk | mˌɑndɛs fɹˈɑns | wˈɪn kˈW kˈi | plˈɛn dA ʒˈɑɹ
+The fatherland, a war-time obstacle, circumventing the rules, was exported in part-time work.
+= The fatherland, a war-time obstacle, circumventing the rules, was exported in part-time work.
+~ fˈɑðəɹlˌænd | wˈɔɹtˌIm ˈɑbstəkᵊl | sˌɜɹkəmvˈɛntɪŋ | ɛkspˈɔɹTᵻd | pˈɑɹttˌIm
+This stand proceeds from the principle, and the proceeds used to support the army are gone; we used to hear so.
+= This stand proceeds from the principle, and the proceeds used to support the army are gone; we used to hear so.
+~ pɹəsˈidz fɹʌm | pɹˈOsˌidz jˈuzd | jˈust tə hˈɪɹ
+Douglas and Lucas, Marcos and Munro, tribesmen and excise taxes.
+= Douglas and Lucas, Marcos and Munro, tribesmen and excise taxes.
+~ dˈʌɡləs | lˈukəs | mˈɑɹkOs | mənɹˈO | tɹˈIbzmən | ˈɛksˌIz
+A. NSAM 288 and B. the GVN is weak.
+= A. NSAM two eighty-eight and B. the GVN is weak.
+~ ˈA. ˈɛnsˌæm tˈu ˈATiˌAt | ʤˌivˌiˈɛn ɪz
+@ other books
+# money, measures and signs
+the field—the Fourteen Points—of the world
+= The field, the Fourteen Points, of the world
+He paid £4 a month, then £1,000, £1.5 million, a £50 note, £4 10s. 6d. and 7s. 6d.; rooms 8s., breakfast 2s. 6d., 1s. and 8d.
+= He paid four pounds a month, then one thousand pounds, one point five million pounds, a fifty pound note, four pounds, ten shillings and sixpence and seven shillings and sixpence; rooms eight shillings, breakfast two shillings and sixpence, one shilling and eightpence.
+He stood five ft. seven in. in height, 6 ft. 2 in. tall, and weighed 180 lbs.
+= He stood five feet seven inches in height, six feet two inches tall, and weighed one hundred eighty pounds.
+It fell 10 in. of rain in 3 hrs. 20 min. at 60 m.p.h. or 95 mph, 4 oz., 12 cwt. and 40 sq. ft.
+= It fell ten inches of rain in three hours twenty minutes at sixty miles an hour or ninety-five miles an hour, four ounces, twelve hundredweight and forty square feet.
+10 km, 5 kg, 3 cm, 20 mm, 100 m, 60 Hz, 5 GHz, 220 V, 75 W, 15 psi, 98 mi.
+= Ten kilometers, five kilograms, three centimeters, twenty millimeters, one hundred meters, sixty hertz, five gigahertz, two hundred twenty volts, seventy-five watts, fifteen pounds per square inch, ninety-eight miles.
+two gals flyin' 'bout; 3 gals. of oil; a 500 lb. bomb; 500-lb. bombs weighing 500 lbs. each; a 12 in. gun; it is 12 in. long; a 10-ft. pole; 10 ft. away
+= Two gals flyin bout; three gallons of oil; a five hundred pound bomb; five hundred-pound bombs weighing five hundred pounds each; a twelve inch gun; it is twelve inches long; a ten-foot pole; ten feet away
+It costs €40 or ¥500, 25¢ each; 5 × 3 = 15; CO2 and H2O; § 12; 98.6°F and 20° C.; ½ cup; 3¾ miles
+= It costs forty euros or five hundred yen, twenty-five cents each; five times three equals fifteen; C O two and H two O; section twelve; ninety-eight point six degrees Fahrenheit and twenty degrees Celsius; one half cup; three and three quarters miles
+radius × √2, E = mc^2, 10 m², x > 5, 3 < 4, about 5% ≈ 6%, π and α rays, χ
+= Radius times the square root of two, E equals mc squared, ten square meters, x is greater than five, three is less than four, about five percent about six percent, pi and alpha rays, chi
+from 8–½ to 7 hours; 8½ hours; 6 ¾ ounces; 3½ years; two and ½
+= From eight and a half to seven hours; eight and a half hours; six and three quarters ounces; three and a half years; two and one half
+sixty-six per cent. advance and forty per cent. of the men. It rose ten per cent. The rest fell.
+= Sixty-six percent advance and forty percent of the men. It rose ten per cent. The rest fell.
+14/100 kinds; 24/7; 50/50; 9/11; 3/8 inch; and/or; he/she
+= Fourteen hundredths kinds; twenty-four seven; fifty-fifty; nine eleven; three eighths inch; and or; he or she
+the first 2 or 3 days, Fig. 12.3, Table 4-1, Eq. (5), Sec. 3.2, Ch. 4, No. 7, Nos. 3 and 4, 3.14159, 0.05, .25, -5 degrees, +10
+= The first two or three days, Figure twelve point three, Table four dash one, Equation five, Section three point two, Chapter four, number seven, numbers three and four, three point one four one five nine, zero point zero five, zero point two five, minus five degrees, plus ten
+the 1890s, the '60s, the 60's, 1914-18, 1919–20, pp. 12–15, 5–10 percent, Jan. 5–7; A.D. 1066, 44 B.C., 500 BCE
+= The eighteen nineties, the sixties, the sixties, nineteen fourteen to nineteen eighteen, nineteen nineteen to nineteen twenty, pages twelve to fifteen, five to ten percent, January fifth to seventh; A.D. ten sixty-six, forty-four B C, five hundred BCE
+diagram a14 to m14 and F14; vitamin B12, the M1 motorway, a B1 bomber, and Room 4B; REPORT NUMBER: DNA 6028F
+= Diagram A fourteen to M fourteen and F fourteen; vitamin B twelve, the M one motorway, a B one bomber, and Room four B; Report Number: DNA six thousand twenty-eight F
+not to exceed $________ in the year; on _______, 19__, at the house of Mr. J________ of ________shire. He said ___ to me.
+= Not to exceed blank dollars in the year; on blank, nineteen blank, at the house of Mr. J of blankshire. He said blank to me.
+“ ‘Oct. 4th, rooms 8s., breakfast 2s. 6d., glass sherry, 8d.’ I see nothing in that.” It weighed 40 lbs.” The end.
+= October fourth, rooms eight shillings, breakfast two shillings and sixpence, glass sherry, eightpence. I see nothing in that. It weighed forty pounds. The end.
+# names, ranks and titles
+Brig.-Gen. Francis C. Barlow, MAJ.-GEN. W. S. HANCOCK, Lieut.-Gen. Grant and Lieut.-Col. Smith; Lieut. Jones
+= Brigadier General Francis C. Barlow, Major General W. S. Hancock, Lieutenant General Grant and Lieutenant Colonel Smith; Lieutenant Jones
+1st Lt. Smith, 2nd Lt., Sgt. York, Cpl. Klinger, Pvt. Ryan, Capt. Ahab, Cmdr. Bond, Supt. Hall
+= First Lieutenant Smith, second Lieutenant, Sergeant York, Corporal Klinger, Private Ryan, Captain Ahab, Commander Bond, Superintendent Hall
+General B. M. Prentiss met Frederick M. Dent, and M. Bidault met M. Pignon.
+= General B. M. Prentiss met Frederick M. Dent, and Monsieur Bidault met Monsieur Pignon.
+D. C. BUELL, Brigadier-General. G. G. MEADE. R. E. RODES' Division and H. HETH'S.
+= D. C. Buell, Brigadier-General. G. G. Meade. R. E. Rodes Division and H. Heth's.
+~ bjˈuəl
+COLONEL OF THE 21ST ILLINOIS, GENERAL MCCLERNAND IN COMMAND, SECRETARY MCNAMARA
+= Colonel of the twenty-first Illinois, General McClernand in Command, Secretary McNamara
+General Don Carlos Buell went to Mobile, Alabama; Don Quixote met Jean Harlow and Leon Trotsky. Bonnet and Hue and cry! Hum! said he.
+= General Don Carlos Buell went to Mobile, Alabama; Don Quixote met Jean Harlow and Leon Trotsky. Bonnet and Hue and cry! Hum! said he.
+~ dˈɑn | ˌæləbˈæmə | hjˈu
+Geo. Washington, Wm. Pitt, Thos. Jefferson, Chas. Darwin, Jas. Madison, Jno. Smith and Robt. Lee. Rev. John Brown, Prof. Huxley, Esq.
+= George Washington, William Pitt, Thomas Jefferson, Charles Darwin, James Madison, John Smith and Robert Lee. Reverend John Brown, Professor Huxley, Esquire.
+Dr. and Mrs. Watson, Mr. Holmes, Mme. Curie, Mlle. Dupont, Messrs. Smith and Jones, Sr., Jr., Ph.D., M.D.
+= Dr. and Mrs. Watson, Mr. Holmes, Madame Curie, Mademoiselle Dupont, Messrs Smith and Jones, Senior, Junior, Ph.D, M.D.
+Pope Julius II. found means; Charles VII. of France; the reign of Charles I. but by the statute; the Emperor Charles V, of whose intrigues; Henry VIII's wives; Louis XIV was
+= Pope Julius the Second found means; Charles the Seventh of France; the reign of Charles the First but by the statute; the Emperor Charles the Fifth, of whose intrigues; Henry the Eighth's wives; Louis the Fourteenth was
+Louis XIV and Henry VIII, chapter XLII, Psalm CXIX, Act III, Scene iv; World War II; Super Bowl XLIX
+= Louis the Fourteenth and Henry the Eighth, chapter forty-two, Psalm one hundred nineteen, Act three, Scene four; World War Two; Super Bowl forty-nine
+Ky. Derby, the Le Mans race, De Quincey, Van Gogh, Ty Cobb, Tan shoes, Sung by all, Chi Omega, Mus musculus
+= Kentucky Derby, the Le Mans race, De Quincey, Van Gogh, Ty Cobb, Tan shoes, Sung by all, Chi Omega, Mus musculus
+# places and firms
+NEAR HAWES' SHOP, VA., May 30, 1864. Nashville, Tenn. and Lexington, Ky. in 1861.
+= Near Hawes Shop, Virginia, May thirtieth, eighteen sixty-four. Nashville, Tennessee and Lexington, Kentucky in eighteen sixty-one.
+Smith & Co. of Baker St., London. The Standard Oil Co. was sued. He lives at 12 Main St. The house is old. St. Paul preached.
+= Smith and Company of Baker Street, London. The Standard Oil Company was sued. He lives at twelve Main Street. The house is old. Saint Paul preached.
+Washington, D. C., April 4. Armies U. S., May 11. U. S. Grant and the U. S. Senate at 11 A. M. on 6.40 P.M., 44 B. C.
+= Washington, DC, April fourth. Armies US, May eleventh. U. S. Grant and the US Senate at eleven A M on six forty P M, forty-four B.C.
+The Pentagon, Washington, D.C. 20301; Cambridge, MA 02138; Boston, Mass. 02138-1234. In Virginia 22101 men fell.
+= The Pentagon, Washington, DC two oh three oh one; Cambridge, Massachusetts oh two one three eight; Boston, Massachusetts oh two one three eight, one two three four. In Virginia twenty-two thousand one hundred one men fell.
+Visit www.example.com or write to info@example.org.
+= Visit example dot com or write to info at example dot org.
+# abbreviations, capitals and old printing
+viz. three things; cf. Smith; ca. 1850; c. 1600; ibid., p. 12; vol. iii, chap. xiv, fig. 3 and MSS. of the time; the 3rd inst.
+= Namely, three things; compare Smith; about eighteen fifty; about sixteen hundred; ibid, page twelve; volume three, chapter fourteen, figure three and manuscripts of the time; the third instant.
+Huber introduced a slave, F. fusca, and M. bonariensis; clover, T. pratense, and H. mutabile. Anat. of Vertebrates, vol. iii; Hist. Nat. des Animaux
+= Huber introduced a slave, F fusca, and M bonariensis; clover, T pratense, and H mutabile. Anat of Vertebrates, volume three; Hist. Nat des Animaux
+LET US now return to the partition. Let us go. THE US FORCES. GIVE US THIS DAY.
+= Let us now return to the partition. Let us go. The US Forces. Give us this Day.
+THE BAR AT THE TOP OF THE HILL. FIRST AID. IRON ORE. BOB SMITH. THE OLD MAN AND THE SEA
+= The Bar at the Top of the Hill. First Aid. Iron Ore. Bob Smith. The Old Man and the Sea
+BRAGG'S ARMY AND THE TERMS OF SURRENDER; LASL
+= Bragg's Army and the TERMS of Surrender; LASL
+~ bɹˈæɡz | tˈɜɹmz | ˌɛlˌAˌɛsˈɛl
+Commodore J⸺, then of the ⸺shire regiment and General ⸺’s order
+= Commodore J, then of the blankshire regiment and General Blank's order
+'T is possible, though not easy; ’t was so; Sam’l McGowan, Gen’l Lee, your ob’t se’v’t
+= Tis possible, though not easy; twas so; Samuel McGowan, General Lee, your obedient servant
+Tho' he slew me, th' old man, o'er the hill, 'tis, 'twas, e'en so, mos' sholy, Le's go, Ole Miss
+= Tho he slew me, the old man, o'er the hill, tis, twas, e'en so, mos sholy, Le's go, Ole Miss
+First. The mode. 2d. The tenure. 3d. The partition; the 2d regiment
+= First. The mode. Second. The tenure. Third. The partition; the second regiment
+חן Hebrew. Κητος Greek. Cetus Latin.
+= Hebrew. Greek. Cetus Latin.
+“Why,” said he, “it’s ’most four o’clock … and I’ve—” He stopped.
+= Why, said he, it's most four o'clock, and I've. He stopped.
+“I have—” He stopped. “Well—” said he. “But—” “No!”
+= I have. He stopped. Well, said he. But. No!
+But mos'ly I wisht dey'd lemme lone, I does. It's mos' night. Goethe'll come, and Goethe'd say so.
+= But mos'ly I wisht dey'd lemme lone, I does. It's mos night. Goethe'll come, and Goethe'd say so.
+the 60's and in his 50's, the early 70's; the '80s; Ky. Derby; five ft. seven in. tall
+= The sixties and in his fifties, the early seventies; the eighties; Kentucky Derby; five feet seven inches tall
+# words that need the right sound
+He made the sweetest bow I ever saw. The boat's bow struck; seated in the bows of his boat.
+= He made the sweetest bow I ever saw. The boat's bow struck; seated in the bows of his boat.
+~ swˈiTᵻst bˈW | bˈOts bˈW | ðə bˈWz
+a bow and arrow; the bow of the fiddle; a ribbon tied in a bow.
+= A bow and arrow; the bow of the fiddle; a ribbon tied in a bow.
+~ bˈO ænd | bˈO ʌv | bˈO.
+We have to be content with a claim. The content of the book; to one's heart's content. Subjected to a close inquiry. Close of the First Day.
+= We have to be content with a claim. The content of the book; to one's heart's content. Subjected to a close inquiry. Close of the First Day.
+~ kəntˈɛnt wɪð | kˈɑntɛnt ʌv | klˈOs ˈɪn | klˈOz ʌv
+rock-pigeon, dinner-table, blood-vessels, sperm-whale, a take-over; half-hour, old-fashioned, broken-down, good-natured, vice-president
+= Rock-pigeon, dinner-table, blood-vessels, sperm-whale, a take-over; half-hour, old-fashioned, broken-down, good-natured, vice-president
+~ ɹˈɑkpˌɪʤ | dˈɪnəɹtˌA | blˈʌdvˌɛs | spˈɜɹmwˌAl | tˈAkˌOvəɹ | hˌæfˈWəɹ | ˌOldfˈæʃənd | dˈWn | ɡˌʊdnˈAʧəɹd | pɹˈɛz
+Goethe, Hegel, Polk, Gould, Keynes, Vera Cruz, Santa Fe; the stomachs, the photographs, philosophic
+= Goethe, Hegel, Polk, Gould, Keynes, Vera Cruz, Santa Fe; the stomachs, the photographs, philosophic
+~ ɡˈɜɹtə | hˈAɡᵊl | pˈOk | ɡˈuld | kˈAnz | vˌɛɹə kɹˈuz | sˌæntə fˈA | stˈʌməks | fˈOTəɡɹˌæfs | fˌɪləsˈɑfɪk
+
+=== script
+# IV. Test Chapter
+
+## A. The First Section
+
+### 1. Casualties
+
+Three battalions came. "C. Military. The army will act."
+
+1. Three battalions were sent to Hue.
+
+2. The GVN will act.
+
+a. First thing.
+
+h. The eighth thing is here.
+
+i. The ninth thing is here.
+
+J. Lawton Collins, General, United States Army.
+
+L. The twelfth thing.
+
+M. The thirteenth thing.
+
+M. Bidault said that aid was slow.
+
+The Chiefs said:
+
+[Note: The Chiefs' paper is cited here.]
+
+> "A. We must act.
+
+> "B. We must not wait."
+
+He was sure of it. He said the palace was
+
+> under heavy mortar fire.
+
+D. The fourth thing.
+
+E. The enemy will react with force.
+
+E. 1. React with force.
+
+6. Conclusions.
+
+A. 1. React with force.
+
+Q. Did he go?
+
+A. Yes, he did.
+
+V. P. Mock, Chairman
+
+Appendix A. The Plan.
+
+A. NSAM 288 is not in force. B. The GVN is weak. C. We must act.
+
+1. The first is here. 2. The second is there. 3. NSAM 288 is third.
+
+He left. J. Lawton Collins went to Saigon. W. Averell Harriman came. C. Douglas Dillon said so. U. Alexis Johnson agreed. G. Mennen Williams and F. Edward Hebert went. L. Mendel Rivers stayed.
+
+The plan has parts. A. NSAM 288 is not in force. B. The GVN is weak. C. Military aid is late. D. Communist China is hostile.
+=== phrases
+Four. | fˈɔɹ. | 0.35
+Test Chapter. | tˈɛst ʧˈæptəɹ. | 1.0
+Section A. | sˈɛkʃən ˈA. | 0.35
+The First Section. | ðə fˈɜɹst sˈɛkʃən. | 1.0
+Section one. | sˈɛkʃən wˈʌn. | 0.35
+Casualties. | kˈæʒəwəltiz. | 1.0
+Three battalions came. | θɹˈi bətˈæljənz kˈAm. | 0.32
+C. | sˈi. | 0.3
+Military. The army will act. | mˈɪlətˌɛɹi. ði ˈɑɹmi wɪl ˈækt. | 0.75
+One. | wˈʌn. | 0.45
+Three battalions were sent to Hue. | θɹˈi bətˈæljənz wɜɹ sˈɛnt tə hwˈA. | 0.75
+Two. | tˈu. | 0.3
+The GVN will act. | ðə ʤˌivˌiˈɛn wɪl ˈækt. | 0.75
+A. | ˈA. | 0.3
+First thing. | fˈɜɹst θˈɪŋ. | 0.75
+H. | ˈAʧ. | 0.3
+The eighth thing is here. | ði ˈAθ θˈɪŋ ɪz hˈɪɹ. | 0.75
+I. | ˈI. | 0.3
+The ninth thing is here. | ðə nˈInθ θˈɪŋ ɪz hˈɪɹ. | 0.75
+J Lawton Collins, General, United States Army. | ʤˈA lˈɔtᵊn kˈɑlənz, ʤˈɛnəɹəl, junˈITᵻd stˈAts ˈɑɹmi. | 0.75
+L. | ˈɛl. | 0.3
+The twelfth thing. | ðə twˈɛlfθ θˈɪŋ. | 0.75
+M. | ˈɛm. | 0.3
+The thirteenth thing. | ðə θˌɜɹtˈinθ θˈɪŋ. | 0.75
+Monsieur Bidault said that aid was slow. | məsjˈɜɹ bidˈO sˈɛd ðæt ˈAd wʌz slˈO. | 0.75
+The Chiefs said: | ðə ʧˈifs sˈɛd: | 1.25
+A. | ˈA. | 0.3
+We must act. | wˌi mˈʌst ˈækt. | 0.75
+B. | bˈi. | 0.3
+We must not wait. | wˌi mˈʌst nˌɑt wˈAt. | 1.25
+Note: The Chiefs paper is cited here. | nˈOt: ðə ʧˈifs pˈApəɹ ɪz sˈITᵻd hˈɪɹ. | 0.32
+End of note. | ˈɛnd ʌv nˈOt. | 1.25
+He was sure of it. He said the palace was under heavy mortar fire. | hˌi wʌz ʃˈʊɹ ʌv ɪt. hˌi sˈɛd ðə pˈæləs wʌz ˈʌndəɹ hˈɛvi mˈɔɹTəɹ fˈIəɹ. | 1.25
+D. | dˈi. | 0.3
+The fourth thing. | ðə fˈɔɹθ θˈɪŋ. | 0.75
+E. The enemy will react with force. | ˈi. ði ˈɛnəmi wɪl ɹiˈækt wɪð fˈɔɹs. | 0.75
+E. One. | ˈi. wˈʌn. | 0.3
+React with force. | ɹiˈækt wɪð fˈɔɹs. | 0.75
+Six. | sˈɪks… | 0.3
+Conclusions. | kənklˈuʒənz. | 0.75
+A. | ˈA. | 0.45
+One. | wˈʌn. | 0.3
+React with force. | ɹiˈækt wɪð fˈɔɹs. | 0.75
+Question. | kwˈɛsʧᵊn. | 0.3
+Did he go? | dˈɪd hi ɡˌO? | 0.75
+Answer. | ˈænsəɹ. | 0.3
+Yes, he did. | jˈɛs, hi dˈɪd. | 0.75
+V.P. Mock, Chairman. | vˌipˈi mˈɑk, ʧˈɛɹmən. | 0.75
+Appendix A. | əpˈɛndɪks ˈA. | 0.3
+The Plan. | ðə plˈæn. | 0.75
+A. | ˈA. | 0.3
+NSAM two eighty-eight is not in force. | ˈɛnsˌæm tˈu ˈATiˌAt ɪz nˌɑt ɪn fˈɔɹs. | 0.32
+B. | bˈi. | 0.3
+The GVN is weak. | ðə ʤˌivˌiˈɛn ɪz wˈik. | 0.32
+C. | sˈi. | 0.3
+We must act. | wˌi mˈʌst ˈækt. | 0.75
+One. | wˈʌn. | 0.3
+The first is here. | ðə fˈɜɹst ɪz hˈɪɹ. | 0.32
+Two. | tˈu. | 0.3
+The second is there. | ðə sˈɛkənd ɪz ðˈɛɹ. | 0.32
+Three. | θɹˈi. | 0.3
+NSAM two eighty-eight is third. | ˈɛnsˌæm tˈu ˈATiˌAt ɪz θˈɜɹd. | 0.75
+He left. J Lawton Collins went to Saigon. | hˌi lˈɛft. ʤˈA lˈɔtᵊn kˈɑlənz wˈɛnt tə sIɡˈɑn. | 0.32
+W Averell Harriman came. C Douglas Dillon said so. | dˈʌbəljˌu ˈAvəɹəl hˈæɹɪmən kˈAm. sˈi dˈʌɡləs dˈɪlən sˈɛd sˌO. | 0.32
+U Alexis Johnson agreed. G Mennen Williams and F. Edward Hebert went. | jˈu əlˈɛksɪs ʤˈɑnsᵊn əɡɹˈid. ʤˈi mˈɛnən wˈɪljəmz ænd ˈɛf ˈɛdwəɹd ˈAbˌɛɹ wˈɛnt. | 0.32
+L Mendel Rivers stayed. | ˈɛl mˈɛndᵊl ɹˈɪvəɹz stˈAd. | 0.75
+The plan has parts. | ðə plˈæn hæz pˈɑɹts. | 0.32
+A. | ˈA. | 0.3
+NSAM two eighty-eight is not in force. | ˈɛnsˌæm tˈu ˈATiˌAt ɪz nˌɑt ɪn fˈɔɹs. | 0.32
+B. | bˈi. | 0.3
+The GVN is weak. | ðə ʤˌivˌiˈɛn ɪz wˈik. | 0.32
+C. | sˈi. | 0.3
+Military aid is late. | mˈɪlətˌɛɹi ˈAd ɪz lˈAt. | 0.32
+D. | dˈi. | 0.3
+Communist China is hostile. | kˈɑmjənɪst ʧˈInə ɪz hˈɑstᵊl. | 0.75
