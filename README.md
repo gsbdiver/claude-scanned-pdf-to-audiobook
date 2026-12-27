@@ -8,6 +8,8 @@ What makes it different: every page is checked against its picture, the finished
 
 All 49 volumes of the Pentagon Papers, as released by the National Archives in 2011: 8,292 scanned pages, 2.6 million words, 317 hours of audio. Blind audits of 734 pages (256,762 words) found no word that differed from the page. The first conversions of the same scans, made with text recognition and a spelling check, had a median of 41 wrong words in every 1,000.
 
+The result is free to read and listen to on the Internet Archive: [The Pentagon Papers, proofread text and audiobooks](https://archive.org/details/pentagon-papers-proofread-text-and-audiobooks).
+
 ## What to expect
 
 - **It takes time and tokens.** The careful route uses about 23,000 tokens a page, so a 300-page book needs about 7 million. With an Anthropic API key, two independent readings of every page cost 6 to 7 cents a page in December 2026. There is a fast route for rough conversions.
